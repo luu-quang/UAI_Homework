@@ -1,6 +1,6 @@
 # UAI_Homework
 
-- Your student ID: **12345678**
-- Your name: **Nguyen Van A**
-- Your class: **DS/CS/ICT/...**
+- Your student ID: 2410818
+- Your name: Luu Minh Quang
+- Your class: DS
 
